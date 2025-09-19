@@ -1,0 +1,71 @@
+.header {
+    text-align: center;
+    background-color: #3864a3;
+    color: gold;
+    margin: 1rem;
+}
+
+body {
+    background: linear-gradient(
+        to left,
+        #163468,
+        #3b5d8c
+    );
+}
+
+h1 {
+    font-family: 'Voltaire', sans-serif;
+    font-size: 3rem;
+    padding: 1em;
+}
+
+
+h3 {
+    font-family: 'Voltaire', sans-serif;
+    font-size: 2rem;
+}
+
+ul {
+    font-family: 'Voltaire', sans-serif;
+    font-size: 1em;
+}
+
+.box {
+    height: auto;
+    width: auto;
+    padding: 1rem;
+    margin: 2rem;
+    position: relative;
+    left: auto;
+    border: 10px;
+    background-color: #81abb3;
+}
+
+.anotherbox {
+    height: auto;
+    width: auto;
+    padding: 1rem;
+    margin: 2rem;
+    position: relative;
+    left: auto;
+    border: 10px;
+    background-color: #81abb3;
+}
+
+.nextpagebox {
+    font-family: 'Voltaire', sans-serif;
+    height: auto;
+    width: 75ch;
+    padding: 2rem;
+    margin-left: 23%;
+    background-color: #81abb3;
+    border-style: dashed;
+    border-color: black;
+    text-align: center;
+}
+
+footer {
+  background-color: #91adc5;
+  color: #0d2f3d;
+  padding: 1rem; 
+}
